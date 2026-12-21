@@ -83,3 +83,11 @@ Nexus is a connection from two different worlds! This library connects the world
 ## Inspirations
 
 Highly inspired in [clap-rs](https://github.com/clap-rs/clap/)
+
+## Sponsors
+
+<p align="center">
+  <a href="https://github.com/sponsors/zoedsoupe">
+    <img src="https://raw.githubusercontent.com/zoedsoupe/zoedsoupe/master/sponsorkit/sponsors.svg" alt="Sponsors" />
+  </a>
+</p>

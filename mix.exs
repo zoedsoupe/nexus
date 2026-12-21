@@ -47,7 +47,10 @@ defmodule Nexus.MixProject do
       name: "nexus_cli",
       licenses: ["WTFPL"],
       contributors: ["zoedsoupe"],
-      links: %{"GitHub" => @source_url},
+      links: %{
+        "GitHub" => @source_url,
+        "Sponsor" => "https://github.com/sponsors/zoedsoupe"
+      },
       files: ~w(lib/nexus lib/nexus.ex LICENSE README.md mix.* examples)
     }
   end
